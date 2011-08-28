@@ -8,7 +8,7 @@ Ports and how to get them running are as follows:
 Name: Snes9X Euphoria
 Latest version: R5 Beta
 Homepage/forum: [[http://code.google.com/p/snes9x-euphoria/]]
-Maintainer: Open due to "Zack discontinuing this port":http://www.dcemu.co.uk/vbulletin/threads/360038-Fond-Farewells-Thanks-for-everything; if you have any interest in maintaining this port or starting your own, PM Ryan or Jerremy ASAP. 
+Maintainer: Open due to "Zack discontinuing this port":http://www.dcemu.co.uk/vbulletin/threads/360038-Fond-Farewells-Thanks-for-everything; he has made the source code available. If you are interested in taking over the project or starting a new port from scratch, let Ryan and/or Jerremy know ASAP. 
 
 HOW TO GET IT RUNNING:
 *DISCLAIMER:* You will have to do some Googling, including but not limited to:
