@@ -36,8 +36,7 @@ Maintainer: Tantric
 
 HOW TO GET IT RUNNING:
 *DISCLAIMER:* You will have to do some Googling, including but not limited to:
-* Finding and installing the latest Homebrew Channel, Snes9X GX Channel (optional), and/or IOS58
-installer (also optional; this is to make the Snes9X GX Channel work.)
+* Finding and installing the latest versions of: Homebrew Channel, Snes9X GX Channel (optional), and/or IOS58 installer (also optional; this is to make the Snes9X GX channel work) 
 * Finding a modchip for your GameCube and installing it
 
 Wii: You will need the latest Homebrew Channel installed on your Wii. After that, copy and paste the apps folder onto the root of your SD card; same goes for the snes9xgx folder. After that, copy over any ROMs you have to the \snes9xgx\roms folder, save files (*.srm, etc) to the \snes9xgx\saves folder, and cheats to the \snes9xgx\cheats folder.
