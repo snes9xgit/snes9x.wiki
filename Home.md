@@ -3,3 +3,4 @@ Welcome to the Snes9x wiki!
 * [[Changelog]]
 * [[Home]]
 * [[Ports]]
+* [[Shaders]]
