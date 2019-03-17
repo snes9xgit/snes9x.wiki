@@ -4,3 +4,4 @@ Frequently Asked Questions
 * [[I get an error about a missing DLL on startup. How do I fix that?]]
 * [[Do I need to set up the diagonal D-Pad directions?]]
 * [[I can't set up controller mappings. The keys don't work.]]
+* [[I've mixed using in-game saves and save states and I've lost my progress. How can I restore it?]]
