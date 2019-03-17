@@ -6,3 +6,4 @@ Frequently Asked Questions
 * [[I can't set up controller mappings. The keys don't work.]]
 * [[I've mixed using in-game saves and save states and I've lost my progress. How can I restore it?]]
 * [[Audio is crackling or skipping.]]
+* [[What version should I use?]]
