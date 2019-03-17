@@ -1,5 +1,5 @@
-Welcome to the snes9x wiki!
-
+Welcome to the Snes9x wiki!
+* [[FAQ]]
 * [[Changelog]]
 * [[Home]]
 * [[Ports]]
