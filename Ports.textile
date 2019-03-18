@@ -1,4 +1,4 @@
-The Windows, GTK, MacOS, and Unix ports are considered the current official ports. The Windows and GTK ports are up-to-date, and the unix port is a little scraggly. tmzz has kindly kept the MacOS port nearly up-to-date.
+The Windows, GTK, MacOS, libretro, and Unix ports are considered the current official ports. The Windows and GTK ports are up-to-date, and the unix port is a little scraggly. tmzz has kindly kept the MacOS port nearly up-to-date.
 
 If you know of anyone who is currently working on a port of Snes9x, or if you have some interest in making a port, please have them go to the Snes9x forums ([[http://www.snes9x.com/phpbb2/]]) and have them register an account there. After that, speak to Ryan and/or Jerremy so you can be let into the devs area and the git so you can have access to the most current code, collaborate with the other developers, make the port officialized, etc.
 Note: Development happens almost entirely on github now.
