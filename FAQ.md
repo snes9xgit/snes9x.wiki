@@ -8,3 +8,4 @@ Frequently Asked Questions
 * [[I've mixed using in-game saves and save states and I've lost my progress. How can I restore it?]]
 * [[Audio is crackling or skipping.]]
 * [[What version should I use?]]
+* [[What are the ideal G-Sync / FreeSync settings?]]
