@@ -21,7 +21,7 @@ An alternative method that may not work as well is to synchronize to the sound o
 * Check "Synchronize with Sound Core"
 * Under "Frame Skipping", select "Fixed" with 0 frames skipped.
 
-# GTK
+## GTK
 It's important to note that most compositors, which all the popular Unix desktop environments use, are blacklisted for both G-Sync and FreeSync, which means variable refresh rate will only work in fullscreen mode, and only if the driver and desktop environment are smart enough to allow it. You can disable compositing or run a different X11 window manager to get around this.
 
 Under Preferences->Display->Hardware Acceleration
