@@ -11,7 +11,8 @@ Under the "Sound Settings" dialog, adjust the following options:
 
 Under the "Display Settings" dialog, adjust the following options:
 * Select either Direct3D or OpenGL as the output mode.
-* Uncheck "Emulate Fullscreen." 
+* Uncheck "Emulate Fullscreen."
+* Set the dropdown in the "Fullscreen Display Settings" box to your panel's native display mode.
 * Depending on your system, "Vsync" may or may not need to be checked.
 * Uncheck "Reduce Input Lag."
 * Under "Frame Skipping," select "Automatic" with at most "0" skipped frames.
