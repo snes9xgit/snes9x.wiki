@@ -1,9 +1,17 @@
-Snes9x requires DirectX9 to run correctly. You can install it manually from
+Snes9x on Windows requires DirectX 9 to use the Direct3D and XAudio2 outputs. You can install it manually from
 here: 
 
 https://www.microsoft.com/en-us/Download/confirmation.aspx?id=35
 
-Some users say that doesn't work. If you still experience problems use this link instead:
+### Will that replace the existing DirectX 10, 11, or 12 installation?
+No. It will only install an extra part of DirectX no longer automatically installed with Windows. 
+
+Most games install these parts secretly during their own installation. We don’t use an installer in order to make it easier to move the Snes9x install around. Also, some download sites have been known to repackage install programs to include spyware. Making Snes9x “unzip and you’re done” prevents them from doing that.
+
+### That still doesn’t fix it.
+If you still experience problems use this link instead:
 
 https://www.microsoft.com/en-us/download/details.aspx?id=6812
+
+It’s a large download, so definitely try the other installer first.
 
