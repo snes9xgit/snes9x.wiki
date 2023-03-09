@@ -11,7 +11,7 @@ NOTE: Unicode support requires a special zlib build - see the end of the zlib en
   https://www.microsoft.com/en-us/download/details.aspx?id=6812
 
 - The following modules can all be downloaded automatically by using:
-      git submodule update --init
+      ```git submodule update --init```
   in the cloned Snes9x git directory, or by using git GUI tools to do the same.
   This is the recommended method of installing these dependencies.
 
