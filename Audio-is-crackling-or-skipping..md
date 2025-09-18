@@ -1,4 +1,4 @@
-A SNES naturally runs at 60.09881 frames per second and generates 534 sound samples per frame. Unfortunately, most modern displays run at fewer than 60 frames per second, usually something like 59.94. This means that if we want the video to be smooth, there will be gaps in the audio. 
+A SNES naturally runs at 60.09881 frames per second. Unfortunately, most modern displays run at fewer than 60 frames per second, usually something matching the North American color TV standard, 59.94. For accurate emulation, the audio has to be in synchronization video. In order to keep the video smooth in this situation, we can't skip any frames, slowing the emulation. This results in there not being enough audio data and creates gaps when it runs out, causing crackling.
 
 Fortunately, we can stretch the audio to fill in the gaps. The sound setting "Input Rate" can be set to whatever Snes9x is actually outputting in terms of audio on your system. So if you have vsync turned on and your monitor runs at 59.94Hz, you can set the input rate to 31955Hz, and there will be no gaps. 
 
